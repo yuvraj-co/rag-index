@@ -1,0 +1,10 @@
+[
+  {"query": "how does KV caching speed up decoding", "expected_source": "attention.md"},
+  {"query": "what is grouped query attention GQA", "expected_source": "attention.md"},
+  {"query": "reducing VRAM footprint with INT4 weights", "expected_source": "quantization.md"},
+  {"query": "speculative decoding draft verifier model", "expected_source": "quantization.md"},
+  {"query": "combining BM25 and vector search with RRF", "expected_source": "retrieval.md"},
+  {"query": "overlapping word windows chunking boundaries", "expected_source": "retrieval.md"},
+  {"query": "JSON schema validation and p95 latency metrics", "expected_source": "evaluation.md"},
+  {"query": "preventing overfitting on prompt tuning splits", "expected_source": "evaluation.md"}
+]

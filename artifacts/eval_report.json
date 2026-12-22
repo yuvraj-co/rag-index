@@ -1,0 +1,266 @@
+{
+  "bm25": {
+    "recall@3": 1.0,
+    "mrr": 1.0,
+    "num_queries": 8,
+    "details": [
+      {
+        "query": "how does KV caching speed up decoding",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "what is grouped query attention GQA",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "reducing VRAM footprint with INT4 weights",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "speculative decoding draft verifier model",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "combining BM25 and vector search with RRF",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md",
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "overlapping word windows chunking boundaries",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "JSON schema validation and p95 latency metrics",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "preventing overfitting on prompt tuning splits",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      }
+    ]
+  },
+  "vector": {
+    "recall@3": 1.0,
+    "mrr": 1.0,
+    "num_queries": 8,
+    "details": [
+      {
+        "query": "how does KV caching speed up decoding",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "what is grouped query attention GQA",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "reducing VRAM footprint with INT4 weights",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "speculative decoding draft verifier model",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "combining BM25 and vector search with RRF",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md",
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "overlapping word windows chunking boundaries",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "JSON schema validation and p95 latency metrics",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "preventing overfitting on prompt tuning splits",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      }
+    ]
+  },
+  "hybrid": {
+    "recall@3": 1.0,
+    "mrr": 1.0,
+    "num_queries": 8,
+    "details": [
+      {
+        "query": "how does KV caching speed up decoding",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "what is grouped query attention GQA",
+        "expected": "attention.md",
+        "top_sources": [
+          "attention.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "reducing VRAM footprint with INT4 weights",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md",
+          "quantization.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "speculative decoding draft verifier model",
+        "expected": "quantization.md",
+        "top_sources": [
+          "quantization.md",
+          "attention.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "combining BM25 and vector search with RRF",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md",
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "overlapping word windows chunking boundaries",
+        "expected": "retrieval.md",
+        "top_sources": [
+          "retrieval.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "JSON schema validation and p95 latency metrics",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      },
+      {
+        "query": "preventing overfitting on prompt tuning splits",
+        "expected": "evaluation.md",
+        "top_sources": [
+          "evaluation.md",
+          "evaluation.md"
+        ],
+        "recall@3": 1.0,
+        "rr": 1.0
+      }
+    ]
+  }
+}

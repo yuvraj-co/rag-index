@@ -1,0 +1,62 @@
+{
+  "chunk_words": 65,
+  "overlap_words": 15,
+  "chunks": [
+    {
+      "chunk_id": "attention.md::chunk-0",
+      "source": "attention.md",
+      "text": "# Attention Mechanisms & KV Caching Scaled dot-product attention computes relevance weights between queries and keys using dot products divided by the square root of the head dimension. Softmax turns those scores into a normalized probability distribution over cached value vectors. During autoregressive decoding, naive Transformers recompute key and value projections for every earlier token at every step. Key-value (KV) caching stores past keys and",
+      "start_word": 0,
+      "end_word": 65
+    },
+    {
+      "chunk_id": "attention.md::chunk-1",
+      "source": "attention.md",
+      "text": "projections for every earlier token at every step. Key-value (KV) caching stores past keys and values in memory so each new token only projects itself and attends against the cached history, cutting decode complexity significantly. Grouped-query attention (GQA) further reduces KV cache footprint by sharing key and value heads across multiple query heads with minimal quality loss.",
+      "start_word": 50,
+      "end_word": 107
+    },
+    {
+      "chunk_id": "evaluation.md::chunk-0",
+      "source": "evaluation.md",
+      "text": "# Evaluating LLM Systems Offline LLM evaluation combines deterministic assertions (exact match, regex, JSON schema validation) with graded quality metrics like token F1 and rubric scoring. Deterministic checks catch structural regressions immediately in CI. Always compare candidate models or prompt revisions on the same pinned dataset and log latency percentiles (p50, p95) alongside accuracy. Tracking per-case regression deltas surfaces subtle trade-offs before shipping to production",
+      "start_word": 0,
+      "end_word": 65
+    },
+    {
+      "chunk_id": "evaluation.md::chunk-1",
+      "source": "evaluation.md",
+      "text": "(p50, p95) alongside accuracy. Tracking per-case regression deltas surfaces subtle trade-offs before shipping to production users. Validation splits should be isolated from prompt-tuning examples to prevent overfitting instructions to the benchmark.",
+      "start_word": 50,
+      "end_word": 81
+    },
+    {
+      "chunk_id": "quantization.md::chunk-0",
+      "source": "quantization.md",
+      "text": "# Quantization & Efficient Inference Post-training quantization maps high-precision FP16 or BF16 weights down to lower bit-widths such as INT8 or INT4. Reducing weight precision cuts VRAM footprint and eases memory bandwidth bottlenecks during token generation. Symmetric quantization uses a zero-point of zero and scales tensor blocks uniformly, while asymmetric quantization adds an offset to preserve skewed activation distributions. Per-channel and group-wise scaling prevent outlier",
+      "start_word": 0,
+      "end_word": 65
+    },
+    {
+      "chunk_id": "quantization.md::chunk-1",
+      "source": "quantization.md",
+      "text": "quantization adds an offset to preserve skewed activation distributions. Per-channel and group-wise scaling prevent outlier weights from crushing dynamic range across an entire matrix. Speculative decoding pairs a small fast draft model with a larger verifier model to propose multiple tokens per step while preserving exact target output distribution.",
+      "start_word": 50,
+      "end_word": 99
+    },
+    {
+      "chunk_id": "retrieval.md::chunk-0",
+      "source": "retrieval.md",
+      "text": "# Hybrid Retrieval & Reciprocal Rank Fusion Pure lexical search like Okapi BM25 excels at exact terminology, error codes, identifiers, and rare nouns. Dense or vector similarity search captures broader topical overlap and term weighting across longer passages. Hybrid retrieval combines both candidate lists using Reciprocal Rank Fusion (RRF), adding 1 / (k + rank) for each retriever without requiring raw score calibration across incompatible",
+      "start_word": 0,
+      "end_word": 65
+    },
+    {
+      "chunk_id": "retrieval.md::chunk-1",
+      "source": "retrieval.md",
+      "text": "1 / (k + rank) for each retriever without requiring raw score calibration across incompatible scales. RRF consistently improves Recall@k and Mean Reciprocal Rank (MRR) over relying on a single retrieval signal. Good chunking preserves local context using overlapping word windows so facts spanning paragraph boundaries are never severed.",
+      "start_word": 50,
+      "end_word": 99
+    }
+  ]
+}
